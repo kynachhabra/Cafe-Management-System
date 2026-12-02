@@ -9,7 +9,7 @@ public class DBConnection {
 
     private static final String USER = "root";
 
-    private static final String PASSWORD = "123456";
+    private static final String PASSWORD = "your_password";
 
     public static Connection getConnection() {
         try {
